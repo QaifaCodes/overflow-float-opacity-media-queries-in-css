@@ -1,0 +1,118 @@
+/* body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+} */
+
+/* html, body {
+  height: 100%; 
+  margin: 0;    
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+
+.main{
+    background-color: aqua;
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    border-left: 2px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main:hover{
+    background-color: rgb(60, 17, 232);
+}
+
+.main:active{
+    background-color: blue;
+}
+
+.in{
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+}
+
+.in:hover{
+    background-color: aquamarine;
+}
+
+@media( max-width: 800px){
+    .main{
+        background-color:tomato;
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        height: 200px;
+        width: 200px;
+    }
+}
+
+
+@media( min-width: 820px){
+    .main{
+        background-color:rgb(175, 238, 15);
+    }
+}
+
+@media( (min-width: 600px) and (max-width:750px)){
+    .main{
+        background-color:rgb(19, 160, 231);
+    }
+}
+
+.over{
+    height: 200px;
+    width:600px;
+    border: 2px solid black;
+    margin-top: 10px;
+    /* overflow: visible; */
+    /* overflow: hidden; */
+    overflow: scroll;
+}
+
+.over img{
+    float:right;
+    /* opacity: 0.2; */
+    filter: contrast(200%);
+}
+
+.grad{
+    height: 200px;
+    width:600px;
+    border: 2px solid black;
+    margin-top: 10px;
+    background-image: linear-gradient(to right, red, yellow);
+    font-size: 3.5rem;
+    text-align: center;
+    display: flex;
+}
+
+.grad:hover{
+    color: aliceblue;
+    background-image: linear-gradient(to right, blue,pink);
+    font-size: 2.5rem;
+}
+
+.gra{
+    height: 200px;
+    width:600px;
+    border: 2px solid black;
+    margin-top: 10px;
+    background-image: linear-gradient(to bottom, red, pink,blue,orange, yellow);
+    font-size: 3.5rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
